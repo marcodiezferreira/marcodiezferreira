@@ -51,11 +51,11 @@ Herramientas pequeñas, gratuitas y de código abierto que uso en mi día a día
 ## 📰 Últimas noticias en mi web
 
 <!-- NOTICIAS:INICIO -->
+- [Asistentes de IA para el trabajo: cómo elegir entre ChatGPT, Claude y Gemini y sacarles partido](https://marcodiez.es/noticias/asistentes-de-ia-para-el-trabajo-chatgpt-claude-gemini/)
+- [Automatizar tareas con IA: la guía práctica para quitarte trabajo sin programar](https://marcodiez.es/noticias/automatizar-tareas-con-ia-guia-practica/)
+- [Usar IA en la empresa sin riesgos: qué datos darle, qué permisos y quién revisa](https://marcodiez.es/noticias/usar-ia-en-la-empresa-sin-riesgos/)
+- [Copias de seguridad para empresas: un procedimiento que sí se puede mantener](https://marcodiez.es/noticias/copias-seguridad-empresas-procedimiento-real/)
 - [Automatizar procesos con IA en una pequeña empresa: por dónde empezar](https://marcodiez.es/noticias/automatizar-procesos-con-ia-pequena-empresa/)
-- [Hosting o VPS: qué necesita tu web y cuándo cambiar](https://marcodiez.es/noticias/hosting-o-vps-para-un-negocio/)
-- [ChatGPT para empresas: qué cambia, cómo se usa y cuándo merece la pena](https://marcodiez.es/noticias/chatgpt-para-empresas-como-funciona-y-compensa/)
-- [Cómo limpiar un WordPress hackeado sin empeorarlo](https://marcodiez.es/noticias/limpiar-wordpress-hackeado-paso-a-paso/)
-- [Cómo migrar correo a Google Workspace sin perder ni un mensaje](https://marcodiez.es/noticias/migrar-correo-google-workspace-sin-perder-mensajes/)
 <!-- NOTICIAS:FIN -->
 
 ## 🧰 Tecnologías
