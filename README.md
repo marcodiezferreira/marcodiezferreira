@@ -51,11 +51,11 @@ Herramientas pequeñas, gratuitas y de código abierto que uso en mi día a día
 ## 📰 Últimas noticias en mi web
 
 <!-- NOTICIAS:INICIO -->
+- [Cómo automatizar Excel con IA para quitarte trabajo repetitivo](https://marcodiez.es/noticias/automatizar-excel-con-ia-guia-practica/)
 - [Asistentes de IA para el trabajo: cómo elegir entre ChatGPT, Claude y Gemini y sacarles partido](https://marcodiez.es/noticias/asistentes-de-ia-para-el-trabajo-chatgpt-claude-gemini/)
 - [Automatizar tareas con IA: la guía práctica para quitarte trabajo sin programar](https://marcodiez.es/noticias/automatizar-tareas-con-ia-guia-practica/)
 - [Usar IA en la empresa sin riesgos: qué datos darle, qué permisos y quién revisa](https://marcodiez.es/noticias/usar-ia-en-la-empresa-sin-riesgos/)
 - [Copias de seguridad para empresas: un procedimiento que sí se puede mantener](https://marcodiez.es/noticias/copias-seguridad-empresas-procedimiento-real/)
-- [Automatizar procesos con IA en una pequeña empresa: por dónde empezar](https://marcodiez.es/noticias/automatizar-procesos-con-ia-pequena-empresa/)
 <!-- NOTICIAS:FIN -->
 
 ## 🧰 Tecnologías
